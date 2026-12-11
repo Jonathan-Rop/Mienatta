@@ -2,7 +2,7 @@
 export const company = {
   name: 'Mienatta Limited',
   shortName: 'MIENATTA',
-  email: 'kmutai315@gmail.com', // Replace with your official email
+  email: 'mbuvavincent@gmail.com', // Replace with your official email
   phone: '+254 721769208', // Replace with your official phone number
   location: 'Nairobi, Kenya',
   tagline: 'Partnerships. Innovation. Progress.',
